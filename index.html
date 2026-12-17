@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Révision Business Models du Web</title>
+<meta name="claude:search" content="Fiches de révision du module Business Models du Web : Business Model Canvas, publicité digitale, freemium, SaaS, marketplaces, modèles hybrides, affiliation, données et KPIs. La page contient des fiches par cours, les formules à connaître, les pièges classiques et un QCM d'entraînement interactif avec correction expliquée. Style antisèche et examen blanc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1513);--ink:light-dark(#14201d,#e8efec);--mute:light-dark(#4d5c58,#a9b8b3);--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--rule:light-dark(#dbe3e0,#26332f);--card:light-dark(#f4f8f6,#15201d);--ok:light-dark(#0b7a4b,#5fd39a);--bad:light-dark(#c4361f,#ff8a76)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:.6em}
+h3{font-size:19px;margin-top:1.4em}
+p{margin:.4em 0 .8em;max-width:70ch}
+ul{padding-left:1.2em;margin:.3em 0 .9em}li{margin:.2em 0}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header{background:var(--g);color:#fff}
+header p{color:var(--lime);font-size:17px}
+.line{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:28px;position:relative}
+.line:before{content:"";position:absolute;left:0;right:0;top:15px;height:6px;background:var(--lime);border-radius:3px}
+.stop{position:relative;padding-right:14px}
+.stop i{display:block;width:36px;height:36px;border-radius:50%;background:var(--g);border:6px solid var(--lime);margin-bottom:12px;position:relative}
+.stop b{display:block;font:700 18px/1.15 "Inter Tight",sans-serif}
+.stop span{display:block;color:var(--lime);font-size:14px;margin:4px 0}
+.stop em{font-style:normal;font-size:13px;background:rgba(255,255,255,.12);padding:2px 7px;border-radius:4px;display:inline-block;margin-top:4px}
+@media(max-width:760px){.line{grid-template-columns:minmax(0,1fr);gap:16px}.line:before{left:15px;right:auto;width:6px;top:0;bottom:0;height:auto}.stop{padding-left:52px}.stop i{position:absolute;left:0;top:0}}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.scroll{overflow-x:auto;display:flex;gap:4px;padding:8px max(5vw,16px)}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:8px}
+.scroll a:hover,.scroll a:focus-visible{background:var(--card);outline:2px solid var(--g)}
+section{border-bottom:1px solid var(--rule)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+.box{background:var(--card);border-radius:12px;padding:18px 20px}
+.key{background:var(--lime);color:#123;border-radius:12px;padding:16px 20px;margin:12px 0}
+.key b{color:var(--g)}
+.warn{border-left:4px solid var(--coral);padding:6px 0 6px 14px;margin:12px 0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:"Inter Tight",sans-serif}
+.tag{font-size:13px;font-weight:600;color:var(--mute)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.steps span{background:var(--g);color:#fff;padding:6px 12px;border-radius:20px;font-size:14px;font-weight:600}
+.steps span:not(:last-child):after{content:" →";color:var(--lime)}
+.big{font:700 clamp(28px,4vw,40px)/1 "Inter Tight",sans-serif;color:var(--g)}
+:root[data-theme=dark] .big{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:var(--lime)}}
+.qa li{margin:.5em 0}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--bad);font-weight:600}
+#quiz{background:var(--g);color:#fff}
+#quiz h2{color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+select,button{font:600 16px Inter,sans-serif;min-height:44px;border-radius:10px;padding:0 16px;border:0;cursor:pointer}
+select{background:#fff;color:#123}
+button{background:var(--lime);color:#123}
+button.ghost{background:transparent;color:#fff;border:2px solid var(--lime)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.qcard{background:#fff;color:#14201d;border-radius:14px;padding:clamp(18px,3vw,30px);max-width:820px}
+.qcard h3{margin-top:0;font-size:clamp(20px,2.6vw,26px)}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{text-align:left;background:#f1f5f3;color:#14201d;font-weight:500;padding:12px 16px;line-height:1.35;border:2px solid transparent}
+.opt:hover{border-color:var(--g)}
+.opt.r{background:#d9f3e4;border-color:#0b7a4b}
+.opt.w{background:#ffe1db;border-color:#c4361f}
+.expl{background:#e6f5c8;border-radius:10px;padding:12px 16px;margin-top:8px}
+.prog{height:8px;background:rgba(255,255,255,.2);border-radius:4px;margin:0 0 16px;max-width:820px}
+.prog div{height:100%;background:var(--lime);border-radius:4px}
+.meta{color:var(--lime);font-size:14px;margin-bottom:8px}
+.missed li{margin:.6em 0}
+@media(prefers-reduced-motion:no-preference){.prog div{transition:width .3s}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+<div class="in">
+<h1>Business Models du Web : tout le module en une page</h1>
+<p>Examen : QCM de 40 questions. Un business model = la manière dont une organisation <b>crée, délivre et capture de la valeur</b> (Osterwalder). Chaque modèle répond à une question centrale et se pilote avec ses propres KPIs.</p>
+<div class="line">
+<div class="stop"><i></i><b>Canvas</b><span>Comment créer de la valeur ?</span><em>9 blocs, Porter, SWOT</em></div>
+<div class="stop"><i></i><b>Publicité</b><span>Comment monétiser l'attention ?</span><em>CTR, CPM, CPC, CPA</em></div>
+<div class="stop"><i></i><b>Freemium & SaaS</b><span>Comment convertir et fidéliser ?</span><em>Conversion, MRR, churn</em></div>
+<div class="stop"><i></i><b>Marketplace</b><span>Comment organiser un marché ?</span><em>GMV, take rate, liquidité</em></div>
+<div class="stop"><i></i><b>Hybrides</b><span>Comment combiner et rentabiliser ?</span><em>CAC, LTV, affiliation</em></div>
+</div>
+</div>
+</header>
+
+<nav><div class="scroll">
+<a href="#methode">Le style du prof</a><a href="#c1">Cours 1 · Intro</a><a href="#c2">Publicité</a><a href="#c3">Freemium & SaaS</a><a href="#c4">Marketplaces</a><a href="#c5">Hybrides & KPIs</a><a href="#formules">Formules</a><a href="#corrige">Corrigé des quiz</a><a href="#quiz">QCM d'entraînement</a>
+</div></nav>
+
+<section id="methode" class="band"><div class="in">
+<h2>Comment le prof formule ses questions</h2>
+<div class="cols">
+<div>
+<p>D'après tes quiz Wooclap et Google Forms, le prof suit presque toujours le même schéma : <b>une bonne réponse qui reprend mot pour mot sa diapo</b>, et trois propositions fausses, souvent absurdes.</p>
+<ul>
+<li><b>Les distracteurs absurdes</b> : « nombre de couleurs dans l'application », « taille du logo », « solde bancaire », « budget de publicité TV ». Élimine-les tout de suite.</li>
+<li><b>Les mots absolus sont presque toujours faux</b> : « toujours », « uniquement », « automatiquement », « garantit », « supprime ».</li>
+<li><b>Les phrases qui commencent par « … »</b> (« Le CAC correspond à… ») attendent la définition du cours.</li>
+</ul>
+</div>
+<div>
+<ul>
+<li><b>Les petits calculs</b> : MRR, churn en nombre de clients, GMV × take rate, commission. Il glisse des réponses pièges qui sont des erreurs de virgule (8, 80, 800).</li>
+<li><b>Les questions Vrai/Faux formulées à l'envers</b> : « La publicité est un business model peu utilisé dans le web » → <span class="no">Faux</span>, c'est l'un des plus utilisés.</li>
+<li><b>Les dates</b> : 1989 (Web), 1994 (1re bannière pub), 2007 (iPhone), 2018 (RGPD).</li>
+</ul>
+<div class="key"><b>Réflexe :</b> raye les réponses absurdes et absolues, il en reste en général une seule, celle qui est nuancée et proche de la diapo.</div>
+</div>
+</div>
+</div></section>
+
+<section id="c1" class="band"><div class="in">
+<h2>Cours 1 · Business model, Web et outils d'analyse</h2>
+<div class="cols">
+<div>
+<h3>Définitions</h3>
+<ul>
+<li><b>Business Model</b> (ou modèle économique, modèle d'affaires) : la manière dont une organisation <b>crée, délivre et capture de la valeur</b> (Alexander Osterwalder). En clair : comment l'entreprise gagne de l'argent. C'est une <b>vision stratégique</b>.</li>
+<li><b>Business Plan</b> : dossier écrit, plus détaillé, qui présente tout le projet de création d'entreprise. <b>Le Business Plan inclut le Business Model</b>, pas l'inverse.</li>
+</ul>
+<div class="tbl"><table class="stack"><thead><tr><th>Concept</th><th>Question</th></tr></thead><tbody>
+<tr><td>Produit</td><td>Qu'est-ce qu'on vend ?</td></tr>
+<tr><td>Business Model</td><td>Comment gagne-t-on de l'argent ?</td></tr>
+<tr><td>Stratégie</td><td>Comment battre les concurrents ?</td></tr>
+</tbody></table></div>
+<p>Il faut faire une <b>analyse concurrentielle</b> pour se démarquer. Un modèle pas assez différenciant rapporte peu, et le business model <b>peut (doit) évoluer</b> avec le marché.</p>
+<h3>Internet ≠ Web</h3>
+<ul>
+<li><b>Internet</b> : infrastructure réseau mondiale créée dans les <b>années 1960</b> (guerre froide). Elle est physique : câbles, routeurs, protocoles, ordinateurs. Son but : partager l'information, connecter des machines, communiquer à distance.</li>
+<li><b>Web (World Wide Web)</b> : créé en <b>1989 par Tim Berners-Lee au CERN</b>. Ce sont des pages reliées par des <b>liens hypertextes</b>, accessibles partout via Internet. Le Web est un service qui fonctionne <i>sur</i> Internet.</li>
+<li><b>Web 1.0</b> : pages statiques, l'internaute lit. <b>Web 2.0</b> : web participatif et social, les utilisateurs créent du contenu.</li>
+<li><b>9 janvier 2007</b> : présentation du premier iPhone. Le mobile change tout, et le trafic mobile dépasse ensuite celui des ordinateurs.</li>
+</ul>
+</div>
+<div>
+<h3>Business Model Canvas : 9 blocs</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Bloc</th><th>Question</th></tr></thead><tbody>
+<tr><td>Segments de clientèle</td><td>Pour qui crée-t-on de la valeur ?</td></tr>
+<tr><td>Proposition de valeur</td><td>Quel problème résout-on, pourquoi nous choisir ?</td></tr>
+<tr><td>Canaux</td><td>Comment atteint-on et livre-t-on le client ?</td></tr>
+<tr><td>Relation client</td><td>Quel type de relation entretient-on ?</td></tr>
+<tr><td>Flux de revenus</td><td>Comment et combien le client paie-t-il ?</td></tr>
+<tr><td>Ressources clés</td><td>De quoi a-t-on besoin ?</td></tr>
+<tr><td>Activités clés</td><td>Que doit-on faire ?</td></tr>
+<tr><td>Partenaires clés</td><td>Avec qui travaille-t-on ?</td></tr>
+<tr><td>Structure de coûts</td><td>Que nous coûte le modèle ?</td></tr>
+</tbody></table></div>
+<h3>Les 5 forces de Porter</h3>
+<ul>
+<li>Intensité de la concurrence entre acteurs existants</li>
+<li>Menace des nouveaux entrants</li>
+<li>Menace des produits de substitution</li>
+<li>Pouvoir de négociation des clients</li>
+<li>Pouvoir de négociation des fournisseurs</li>
+</ul>
+<h3>Matrice SWOT</h3>
+<p><b>Interne</b> : Forces (Strengths), Faiblesses (Weaknesses). <b>Externe</b> : Opportunités, Menaces (Threats).</p>
+<p class="tag">Ces trois schémas étaient des images dans le PDF : ce sont les définitions classiques.</p>
+</div>
+</div>
+</div></section>
+
+<section id="c2" class="band"><div class="in">
+<h2>Cours 2 · Le modèle publicitaire : la gratuité monétisée</h2>
+<p><b>Principe</b> : l'utilisateur accède à un service gratuit, et l'entreprise vend de la <b>visibilité aux annonceurs</b>. C'est l'un des modèles les plus utilisés du web.</p>
+<div class="cols">
+<div>
+<h3>Les 7 ères de la publicité digitale</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Ère</th><th>Dates</th><th>À retenir</th></tr></thead><tbody>
+<tr><td>De l'attention</td><td>1994–1998</td><td>1re bannière en 1994. Pas de ciblage ni de stratégie : les pubs marchaient juste parce qu'elles étaient là.</td></tr>
+<tr><td>De l'intention</td><td>1999–2002</td><td>Moteurs de recherche : plus besoin d'interrompre l'utilisateur.</td></tr>
+<tr><td>Sociale et comportementale</td><td>2003–2008</td><td>Réseaux sociaux : qui est l'utilisateur ? Pubs plus pertinentes, mais utilisateurs plus réticents à être suivis.</td></tr>
+<tr><td>Native et mobile</td><td>2009–2011</td><td>Les taux de clics chutent, le smartphone arrive, la pub devient du contenu.</td></tr>
+<tr><td>Programmatique</td><td>2012–2017</td><td><b>Real Time Bidding</b> : enchères à la seconde.</td></tr>
+<tr><td>Respect de la vie privée</td><td>2018–2020</td><td><b>RGPD</b>, bannières de cookies.</td></tr>
+<tr><td>IA et prédictif</td><td>2021–auj.</td><td>Enchères ajustées automatiquement, mais manque de transparence.</td></tr>
+</tbody></table></div>
+</div>
+<div>
+<h3>Les 5 formats</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Format</th><th>Plus</th><th>Moins</th></tr></thead><tbody>
+<tr><td><b>Display</b> (bannières)</td><td>Grande portée, simple, visible</td><td>Faible taux de clic, saturation, ignoré</td></tr>
+<tr><td><b>Search</b> (moteurs)</td><td>Très forte intention d'achat, bon ROI, ciblage précis</td><td>Concurrence forte, mots-clés chers</td></tr>
+<tr><td><b>Vidéo</b> (pre-roll avant, mid-roll pendant, post-roll après)</td><td>Mémorable, impact émotionnel</td><td>Production chère, intrusive</td></tr>
+<tr><td><b>Native advertising</b></td><td>Engagement supérieur, expérience fluide</td><td>Confusion info/pub, questions éthiques</td></tr>
+<tr><td><b>Influenceurs</b></td><td>Audience engagée</td><td>Format controversé</td></tr>
+</tbody></table></div>
+<p>Le <b>native advertising</b> ressemble à un contenu éditorial : pub dans les jeux, filtres Snapchat sponsorisés, recommandations de contenu. Les <b>influenceurs</b> sont payés de 3 façons : paiement fixe, affiliation, produits offerts.</p>
+<h3>KPIs de la publicité</h3>
+<ul>
+<li><b>CTR</b> (Click-Through Rate) = <b>taux de clics</b> = clics ÷ impressions × 100</li>
+<li><b>CPM</b> = coût pour mille impressions · <b>CPC</b> = coût par clic · <b>CPA</b> = coût par action (achat, inscription)</li>
+<li>Un <b>CTR de 0,9 %</b> est plutôt <b>bon</b> : en display, la moyenne tourne autour de 0,1 à 0,5 %.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="c3" class="band"><div class="in">
+<h2>Freemium et SaaS : convertir puis fidéliser</h2>
+<div class="cols">
+<div>
+<h3>Freemium : l'art de la frustration contrôlée</h3>
+<p>Contraction de <b>Free + Premium</b>. On donne assez de valeur gratuitement pour attirer et fidéliser, et on garde des fonctionnalités pour inciter à payer.</p>
+<p><b>Parcours psychologique</b> :</p>
+<div class="steps"><span>Découverte sans risque</span><span>Création d'habitude</span><span>Apparition des limites</span><span>Passage au premium</span></div>
+<p><b>5 techniques de frustration</b> : limitation de fonctionnalités, limitation quantitative, publicités, temps d'attente, qualité dégradée.</p>
+<p><b>Les 3 questions pour construire l'offre</b> :</p>
+<ul>
+<li>Que donner gratuitement ? → assez de valeur pour <b>créer l'habitude</b>.</li>
+<li>Que garder en premium ? → les fonctionnalités qui apportent un <b>gain clair</b>.</li>
+<li>Quand déclencher la frustration ? → quand l'utilisateur <b>a déjà compris la valeur</b>.</li>
+</ul>
+<div class="tbl"><table><thead><tr><th>Trop gratuit</th><th>Trop limité</th></tr></thead><tbody>
+<tr><td>Les utilisateurs ne paient jamais</td><td>Ils partent avant de comprendre la valeur</td></tr>
+<tr><td>Peu de revenus, coûts élevés</td><td>Peu d'adoption, produit frustrant</td></tr>
+</tbody></table></div>
+<p><b>KPIs</b> : activation, usage régulier, <b>conversion free → premium</b>, churn, ARPU, CAC vs LTV.</p>
+<p><b>Risques</b> : les gratuits coûtent cher, conversion trop faible, produit frustrant, cannibalisation de l'offre payante, explosion des coûts techniques (stockage, IA, support, bande passante).</p>
+</div>
+<div>
+<h3>SaaS : Software as a Service</h3>
+<p>On vend l'<b>accès en ligne</b> à un logiciel, par <b>abonnement</b> mensuel ou annuel.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Ancien logiciel</th><th>SaaS</th></tr></thead><tbody>
+<tr><td>Achat unique</td><td>Abonnement récurrent</td></tr>
+<tr><td>Installation locale</td><td>Accès en ligne</td></tr>
+<tr><td>Mises à jour ponctuelles</td><td>Amélioration continue</td></tr>
+<tr><td>Coût initial élevé</td><td>Paiement mensuel / annuel</td></tr>
+<tr><td>Relation courte</td><td>Relation long terme</td></tr>
+</tbody></table></div>
+<p><b>Pour l'entreprise</b> : revenus récurrents, prévisibilité, relation continue, upsell, données d'usage. <b>Pour le client</b> : accès immédiat, pas d'installation, coût d'entrée faible, mises à jour incluses.</p>
+<p><b>Métriques</b> : MRR, ARR, churn, CAC, LTV, ARPU, <b>expansion revenue</b> (revenus issus de l'upsell ou de l'upgrade), <b>activation rate</b> (part des inscrits qui ont compris la valeur).</p>
+<p><b>5 stratégies de prix</b> : par utilisateur (Slack, Microsoft 365), par usage (API, cloud, IA), par fonctionnalités (Basic, Pro, Enterprise), par volume (stockage, contacts), enterprise (sur devis, SLA).</p>
+<p><b>Risques</b> : churn élevé, CAC trop important, produit trop complexe, concurrence forte, support coûteux, prix difficile à justifier dans la durée.</p>
+<div class="steps"><span>Acquisition</span><span>Activation</span><span>Usage</span><span>Conversion</span><span>Rétention</span></div>
+</div>
+</div>
+<div class="key"><b>Exemple du cours</b> : un outil à 20 €/mois, 1 000 clients, churn mensuel de 5 %. MRR = 1 000 × 20 = <b>20 000 €</b>. ARR = <b>240 000 €</b>. Clients perdus = 5 % × 1 000 = <b>50 par mois</b>, soit 1 000 € de MRR perdu chaque mois. Durée de vie moyenne ≈ 1 ÷ 5 % = 20 mois, donc LTV ≈ 20 × 20 = <b>400 €</b>.</div>
+</div></section>
+
+<section id="c4" class="band"><div class="in">
+<h2>Marketplaces : créer un marché, l'équilibrer, prélever une commission</h2>
+<p class="tag">Dans tes fichiers, ce cours se trouve dans le PDF nommé « Cours 3 », mais la diapo indique « Cours n°4 ».</p>
+<div class="cols">
+<div>
+<p><b>Définition</b> : une plateforme qui <b>met en relation plusieurs groupes d'utilisateurs</b> afin de faciliter une transaction. Elle ne possède pas forcément ce qui est vendu (Airbnb n'a pas de logements, Uber pas de voitures), contrairement à l'e-commerce classique qui achète et stocke.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Marketplace</th><th>Offre</th><th>Demande</th></tr></thead><tbody>
+<tr><td>Vinted</td><td>Vendeurs de vêtements</td><td>Acheteurs</td></tr>
+<tr><td>Airbnb</td><td>Hôtes</td><td>Voyageurs</td></tr>
+<tr><td>Malt</td><td>Freelances</td><td>Entreprises</td></tr>
+<tr><td>Uber</td><td>Chauffeurs</td><td>Passagers</td></tr>
+<tr><td>Too Good To Go</td><td>Commerçants</td><td>Consommateurs</td></tr>
+</tbody></table></div>
+<p><b>Valeur créée</b> : plus d'offres, recherche facilitée, prix comparés, paiement sécurisé, confiance, moins de frictions, transaction simplifiée.</p>
+<p><b>6 sources de revenus</b> : commission sur transaction (la plus classique), frais de service, abonnement vendeur, mise en avant payante, publicité, services complémentaires (assurance, livraison, paiement sécurisé).</p>
+<div class="key"><b>GMV</b> (Gross Merchandise Value) = montant total des transactions. <b>Take rate</b> = pourcentage prélevé. <b>Revenu = GMV × take rate</b>.<br>Exemple : 1 000 000 € × 10 % = <b>100 000 €</b>. Commission de 15 % sur 100 € = <b>15 €</b>.</div>
+<div class="warn">Le GMV n'est pas le chiffre d'affaires de la plateforme : elle ne garde que sa commission.</div>
+</div>
+<div>
+<h3>Le problème de la poule et de l'œuf</h3>
+<p>Il faut attirer <b>à la fois l'offre et la demande</b>. Sans offre, les acheteurs ne viennent pas. Sans demande, les vendeurs partent. Une marketplace démarre avec un <b>équilibre</b> entre les deux. <b>Solution</b> : commencer petit et ciblé (une niche, une zone géographique) pour créer un premier marché liquide.</p>
+<p><b>Attirer l'offre</b> : contacter les vendeurs à la main, premiers mois gratuits, commission réduite, visibilité garantie, aide à la mise en ligne. <b>Attirer la demande</b> : offre claire, promos de lancement, avis et garanties, communauté ciblée, SEO, contenu utile, expérience simple.</p>
+<p><b>Subventionner un côté du marché</b> : faire payer moins, voire rien, à un côté pour lancer la boucle.</p>
+<h3>Effets de réseau</h3>
+<p>Un effet de réseau existe quand <b>le produit devient plus utile quand le nombre d'utilisateurs augmente</b>.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Direct</th><th>Indirect / croisé</th></tr></thead><tbody>
+<tr><td>Plus d'utilisateurs du même groupe = plus utile</td><td>Plus d'utilisateurs d'un côté = plus utile pour l'autre côté</td></tr>
+<tr><td>WhatsApp, LinkedIn, Instagram</td><td>Uber, Airbnb, Vinted, Malt</td></tr>
+</tbody></table></div>
+<p>Dans une marketplace, l'effet est souvent <b>croisé</b> : l'offre attire la demande, et la demande attire l'offre.</p>
+<div class="steps"><span>Plus d'offre</span><span>Plus de choix</span><span>Plus d'acheteurs</span><span>Plus de transactions</span><span>Plus attractif pour les vendeurs</span></div>
+</div>
+</div>
+<div class="cols" style="margin-top:12px">
+<div class="box"><h3 style="margin-top:0">Confiance</h3><p>Elle est centrale parce que <b>les transactions se font souvent entre inconnus</b>. Ce qui la crée : <b>avis et notes</b>, paiement sécurisé, profils vérifiés, photos, support réactif, garanties.</p></div>
+<div class="box"><h3 style="margin-top:0">Désintermédiation</h3><p>Les utilisateurs se rencontrent sur la plateforme mais <b>finalisent la transaction en dehors</b>. La plateforme perd alors sa commission.</p></div>
+<div class="box"><h3 style="margin-top:0">Liquidité</h3><p>La capacité à <b>faire rencontrer rapidement une offre et une demande pertinentes</b>.</p></div>
+<div class="box"><h3 style="margin-top:0">Multi-homing</h3><p>Utiliser <b>plusieurs plateformes concurrentes</b> pour un même besoin (Vinted et Leboncoin). Raisons : comparer les prix, multiplier ses chances, accéder à plus d'offres, profiter de fonctionnalités différentes. Un inscrit n'est pas forcément fidèle. La plateforme fidélise par la qualité, la confiance, les avantages, la simplicité et les outils pros.</p></div>
+</div>
+<h3>KPIs d'une marketplace</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>KPI</th><th>Ce qu'il mesure</th></tr></thead><tbody>
+<tr><td>GMV</td><td>Volume total des transactions</td></tr>
+<tr><td>Take rate</td><td>Pourcentage prélevé</td></tr>
+<tr><td>Revenu</td><td>GMV × take rate</td></tr>
+<tr><td>Acheteurs / vendeurs actifs</td><td>Ceux qui agissent ou sont réellement disponibles</td></tr>
+<tr><td>Taux de conversion</td><td>Part des visiteurs qui réalisent une transaction</td></tr>
+<tr><td>Temps avant 1re transaction</td><td>La rapidité avec laquelle l'utilisateur trouve de la valeur</td></tr>
+<tr><td>Rétention</td><td>La capacité à faire revenir acheteurs et vendeurs</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="c5" class="band"><div class="in">
+<h2>Cours 5 · Modèles hybrides, affiliation, données et rentabilité</h2>
+<div class="cols">
+<div>
+<h3>Modèles hybrides</h3>
+<p>Ils combinent plusieurs business models pour monétiser différents usages, clients ou moments du parcours, et pour <b>ne pas dépendre d'une seule source de revenus</b>.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Entreprise</th><th>Modèles combinés</th></tr></thead><tbody>
+<tr><td>Spotify</td><td>Freemium + abonnement + publicité</td></tr>
+<tr><td>YouTube</td><td>Publicité + abonnement + créateurs</td></tr>
+<tr><td>LinkedIn</td><td>Freemium + abonnement + publicité + recrutement</td></tr>
+<tr><td>Amazon</td><td>E-commerce + marketplace + abonnement + publicité</td></tr>
+<tr><td>Airbnb</td><td>Marketplace + commission + frais de service</td></tr>
+</tbody></table></div>
+<p><b>Pourquoi</b> : toucher plusieurs types d'utilisateurs, monétiser les gratuits, augmenter le revenu par client, réduire la dépendance, créer des revenus récurrents. <b>Risques</b> : UX trop complexe, trop de pubs, conflit gratuit/premium, rentabilité difficile à mesurer, perte de confiance si les données sont mal utilisées.</p>
+<h3>Affiliation</h3>
+<p>On <b>recommande</b> un produit et on touche une <b>commission quand l'utilisateur réalise une action</b> : achat, inscription, devis, abonnement. Exemples : comparateurs, blogs, influenceurs avec liens, newsletters, sites de bons plans.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Avantages</th><th>Limites</th></tr></thead><tbody>
+<tr><td>Faible coût de départ</td><td>Dépendance aux partenaires</td></tr>
+<tr><td>Pas besoin de créer le produit</td><td>Commissions parfois faibles</td></tr>
+<tr><td>Modèle mesurable</td><td>Forte concurrence SEO</td></tr>
+<tr><td>Revenus liés à la performance</td><td>Revenus irréguliers, risque de perte de confiance</td></tr>
+</tbody></table></div>
+<p><b>Mini-cas du média étudiant</b> : on choisit les partenaires <b>utiles pour le public</b> (banque, assurance habitation, logement, logiciel de CV, matériel reconditionné). On évite la « formation privée très chère à 100 € » : la commission est grosse, mais elle détruit la confiance des lecteurs.</p>
+</div>
+<div>
+<h3>La donnée</h3>
+<p>Elle est rarement vendue directement. Elle sert surtout à <b>améliorer le modèle</b> : cibler la pub, personnaliser, recommander, améliorer le matching, réduire le churn, adapter les prix, mesurer la performance.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Vendre la donnée</th><th>Utiliser la donnée</th></tr></thead><tbody>
+<tr><td>Monétisation directe</td><td>Amélioration du modèle</td></tr>
+<tr><td>Plus sensible</td><td>Plus fréquent</td></tr>
+<tr><td>Risque de confiance élevé</td><td>Peut améliorer l'expérience</td></tr>
+</tbody></table></div>
+<p><b>Usage par modèle</b> : publicité → ciblage. Freemium → repérer ceux qui sont prêts à passer premium. SaaS → repérer les clients à risque de churn. Marketplace → matching offre/demande. Affiliation → savoir quels contenus convertissent.</p>
+<h3>Chiffre d'affaires ≠ rentabilité</h3>
+<p>Une entreprise peut avoir beaucoup d'utilisateurs ou de revenus <b>sans être rentable</b>. Un business model rentable doit <b>générer plus de valeur qu'il ne coûte à maintenir et à développer</b>.</p>
+<p><b>Coûts fréquents</b> : acquisition, pub, développement, serveurs, support, modération, paiement, contenu, promos, équipes commerciales.</p>
+<h3>Signaux d'un modèle fragile</h3>
+<ul>
+<li>Les utilisateurs ne veulent pas payer, le CAC est trop élevé, le churn est fort.</li>
+<li>Les gratuits coûtent trop cher, il y a peu de transactions, la marketplace manque de liquidité.</li>
+<li>L'entreprise dépend d'une seule source de revenus, la confiance baisse, les revenus ne couvrent pas les coûts.</li>
+</ul>
+<div class="key"><b>Les 5 questions finales</b> : quelle valeur crée-t-on ? Pour qui ? Comment attirer et garder les utilisateurs ? Comment gagner de l'argent ? Comment devenir rentable dans la durée ?</div>
+</div>
+</div>
+<h3>Quels KPIs pour quel modèle</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Modèle</th><th>KPIs importants</th></tr></thead><tbody>
+<tr><td>Publicité</td><td>CPM, CPC, CPA, CTR, audience</td></tr>
+<tr><td>Freemium</td><td>Activation, conversion free → premium, coût des gratuits</td></tr>
+<tr><td>SaaS</td><td>MRR, ARR, churn, rétention, CAC, LTV</td></tr>
+<tr><td>Marketplace</td><td>GMV, take rate, liquidité, transactions, offre active</td></tr>
+<tr><td>Affiliation</td><td>Clics, taux de conversion, commission, revenu par contenu</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="formules" class="band"><div class="in">
+<h2>Les formules à connaître par cœur</h2>
+<div class="cols">
+<div class="box"><b>MRR</b> = clients abonnés × prix mensuel<br><span class="big">1 000 × 20 € = 20 000 €</span></div>
+<div class="box"><b>ARR</b> = MRR × 12<br><span class="big">20 000 × 12 = 240 000 €</span></div>
+<div class="box"><b>Clients perdus</b> = clients × churn<br><span class="big">1 000 × 8 % = 80</span></div>
+<div class="box"><b>Revenu marketplace</b> = GMV × take rate<br><span class="big">1 M€ × 10 % = 100 k€</span></div>
+<div class="box"><b>CAC</b> = dépenses d'acquisition ÷ nouveaux clients<br><span class="big">5 000 € ÷ 100 = 50 €</span></div>
+<div class="box"><b>LTV</b> ≈ revenu mensuel × durée de vie (en mois)<br><span class="big">20 € × 24 = 480 €</span></div>
+<div class="box"><b>Ratio LTV ÷ CAC</b> : il faut LTV > CAC, idéalement environ 3 fois plus<br><span class="big">150 ÷ 50 = 3</span></div>
+<div class="box"><b>CTR</b> = clics ÷ impressions × 100<br><span class="big">90 ÷ 10 000 = 0,9 %</span></div>
+<div class="box"><b>Conversion</b> = convertis ÷ gratuits × 100<br><span class="big">100 ÷ 1 000 = 10 %</span></div>
+</div>
+<p class="tag">Les exemples chiffrés sont des exemples de calcul, sauf ceux tirés de tes quiz (MRR, churn à 8 %, CAC/LTV).</p>
+</div></section>
+
+<section id="corrige" class="band"><div class="in">
+<h2>Corrigé de tes quiz en cours</h2>
+<div class="cols">
+<ul class="qa">
+<li>La publicité est un business model peu utilisé dans le web → <span class="ok">Faux</span> <span class="no">(tu avais coché Vrai)</span></li>
+<li>Année de la 1re pub sur le web → <span class="ok">1994</span></li>
+<li>Le CTR, c'est → <span class="ok">le taux de clics</span></li>
+<li>Un CTR de 0,9 %, est-ce bien ? → <span class="ok">Oui</span>, au-dessus de la moyenne du display</li>
+<li>Chiffre d'affaires = rentabilité ? → <span class="ok">Non, on peut générer du CA sans être rentable</span></li>
+<li>Le CAC correspond à → <span class="ok">le coût d'acquisition client</span></li>
+<li>La LTV correspond à → <span class="ok">la valeur totale générée par un client dans le temps</span></li>
+<li>Situation la plus favorable → <span class="ok">CAC = 50 € et LTV = 150 €</span></li>
+<li>MRR de 1 000 clients à 20 €/mois → <span class="ok">20 000 €</span></li>
+</ul>
+<ul class="qa">
+<li>Churn de 8 % sur 1 000 clients → <span class="ok">80 clients par mois</span> <span class="no">(tu avais répondu 40)</span></li>
+<li>Pourquoi un churn élevé est dangereux → <span class="ok">il oblige à remplacer beaucoup de clients régulièrement</span></li>
+<li>KPI important pour une marketplace → <span class="ok">GMV</span></li>
+<li>Un business model rentable doit surtout → <span class="ok">générer plus de valeur qu'il ne coûte</span></li>
+<li>Poule et œuf → <span class="ok">il faut attirer à la fois l'offre et la demande</span></li>
+<li>Un effet de réseau existe quand → <span class="ok">le produit devient plus utile avec plus d'utilisateurs</span></li>
+<li>Effet de réseau d'une marketplace → <span class="ok">croisé</span></li>
+<li>Pourquoi la confiance est centrale → <span class="ok">transactions entre inconnus</span> · Ce qui la crée → <span class="ok">avis et notes</span></li>
+<li>Désintermédiation → <span class="ok">transaction finalisée hors plateforme</span> · Liquidité → <span class="ok">rencontre rapide offre/demande</span> · KPI de valeur rapide → <span class="ok">temps avant 1re transaction</span></li>
+</ul>
+</div>
+</div></section>
+
+<section id="quiz" class="band"><div class="in">
+<h2>QCM d'entraînement</h2>
+<div class="bar">
+<label for="ch" class="meta" style="margin:0">Chapitre</label>
+<select id="ch">
+<option value="all">Tout le module</option>
+<option value="c1">Cours 1 · Intro, Canvas, Porter</option>
+<option value="c2">Publicité</option>
+<option value="c3">Freemium & SaaS</option>
+<option value="c4">Marketplaces</option>
+<option value="c5">Hybrides, données, KPIs</option>
+</select>
+<button id="go">Examen blanc (40 questions)</button>
+<button id="all" class="ghost">Toutes les questions du chapitre</button>
+</div>
+<div class="prog"><div id="pb" style="width:0"></div></div>
+<div id="qz"></div>
+</div></section>
+
+<script>
+{
+const Q=[
+["c1","Selon Osterwalder, un business model représente…",["La manière dont une organisation crée, délivre et capture de la valeur","Le dossier écrit présentant tout le projet de création d'entreprise","La charte graphique et le logo de l'entreprise","La liste de tous les concurrents"],"C'est la définition d'Osterwalder. Le dossier écrit, c'est le Business Plan."],
+["c1","Quelle est la différence entre Business Model et Business Plan ?",["Le Business Plan est un dossier écrit qui inclut le Business Model","C'est exactement la même chose","Le Business Model inclut le Business Plan","Le Business Plan ne concerne que le marketing"],"Le BM est une vision stratégique, le BP est un document plus détaillé qui le contient."],
+["c1","« Comment gagne-t-on de l'argent ? » est la question du…",["Business Model","Produit","Logo","Service juridique"],"Produit = qu'est-ce qu'on vend ? Stratégie = comment battre les concurrents ?"],
+["c1","Qui a créé le World Wide Web, et quand ?",["Tim Berners-Lee au CERN en 1989","Steve Jobs en 2007","Bill Gates en 1995","Mark Zuckerberg en 2004"],"1989, au CERN : des pages reliées par des liens hypertextes."],
+["c1","Internet et le Web…",["Internet est l'infrastructure réseau, le Web est un service de pages qui fonctionne dessus","Sont exactement la même chose","Le Web a été créé avant Internet","Internet n'existe que sur mobile"],"Internet date des années 1960 (câbles, routeurs, protocoles). Le Web date de 1989."],
+["c1","Que s'est-il passé le 9 janvier 2007 ?",["La présentation du premier iPhone","La création d'Internet","La naissance de Google","L'entrée en vigueur du RGPD"],"Le smartphone a fait basculer les usages vers le mobile."],
+["c1","Le Web 2.0 se caractérise par…",["Un web participatif où les utilisateurs créent du contenu","Des pages uniquement statiques","La disparition des réseaux sociaux","L'absence totale de publicité"],"Web 1.0 = lecture de pages statiques. Web 2.0 = participation et réseaux sociaux."],
+["c1","Combien de blocs compte le Business Model Canvas ?",["9","4","5","12"],"Segments, proposition de valeur, canaux, relation client, revenus, ressources, activités, partenaires, coûts."],
+["c1","Quel bloc du Canvas explique pourquoi le client choisit l'entreprise ?",["La proposition de valeur","La structure de coûts","Les partenaires clés","Les ressources clés"],"La proposition de valeur répond au problème du client."],
+["c1","Lequel de ces éléments ne fait PAS partie des 5 forces de Porter ?",["Le nombre de salariés de l'entreprise","La menace des nouveaux entrants","Le pouvoir de négociation des fournisseurs","La menace des produits de substitution"],"Les 5 forces : concurrence, nouveaux entrants, substituts, pouvoir des clients, pouvoir des fournisseurs."],
+["c1","Dans une matrice SWOT, les opportunités et les menaces sont…",["Des facteurs externes","Des facteurs internes","Des indicateurs financiers","Des blocs du Canvas"],"Forces et faiblesses = interne. Opportunités et menaces = externe."],
+["c2","La publicité est un business model peu utilisé dans le web.",["Faux","Vrai"],"C'est l'un des modèles les plus utilisés : gratuité pour l'utilisateur, visibilité vendue aux annonceurs."],
+["c2","En quelle année est apparue la 1re pub sur le web ?",["1994","1984","1996"],"1994 : la première bannière, au début de l'ère de l'attention (1994-1998)."],
+["c2","Qu'est-ce que le CTR ?",["Le taux de clics","Le nombre d'impressions","Le coût par mille"],"CTR = Click-Through Rate = clics ÷ impressions. Le coût par mille, c'est le CPM."],
+["c2","J'ai un CTR de 0,9 %, est-ce bien ?",["Oui","Non"],"En display, la moyenne tourne autour de 0,1 à 0,5 %, donc 0,9 % est un bon score."],
+["c2","Dans le modèle publicitaire…",["L'utilisateur accède gratuitement au service et l'entreprise vend de la visibilité aux annonceurs","L'utilisateur paie un abonnement obligatoire","L'annonceur est toujours gratuit","Les données ne servent jamais"],"C'est la « gratuité monétisée »."],
+["c2","L'ère de l'intention (1999-2002) est marquée par…",["Les moteurs de recherche","Le RGPD","Le Real Time Bidding","Les influenceurs"],"Plus besoin d'interrompre l'utilisateur : il cherche lui-même."],
+["c2","Le Real Time Bidding (enchères à la seconde) appartient à…",["L'ère programmatique (2012-2017)","L'ère de l'attention (1994-1998)","L'ère de l'intention (1999-2002)","L'ère sociale (2003-2008)"],"Programmatique = achat automatisé aux enchères en temps réel."],
+["c2","Le RGPD et les bannières de cookies correspondent à…",["L'ère du respect de la vie privée (2018-2020)","L'ère native et mobile","L'ère de l'attention","L'ère programmatique"],"La confidentialité des utilisateurs passe au centre des préoccupations."],
+["c2","Le principal avantage de la publicité Search est…",["Une très forte intention d'achat","Un coût de production vidéo élevé","Le fait qu'aucun mot-clé ne coûte cher","Une grande saturation publicitaire"],"L'annonce apparaît quand l'utilisateur cherche déjà quelque chose."],
+["c2","Le native advertising est une publicité…",["Intégrée au contenu pour ressembler à un contenu éditorial","Uniquement diffusée à la télévision","Toujours affichée en pop-up","Sans aucun enjeu éthique"],"Le risque : la confusion entre information et publicité."],
+["c2","Une publicité « pre-roll » est diffusée…",["Avant une vidéo","Pendant une vidéo","Après une vidéo","Dans les résultats de recherche"],"Pre-roll = avant, mid-roll = pendant, post-roll = après."],
+["c2","Le principal inconvénient du display est…",["Un faible taux de clic","Une mise en place très complexe","Une portée trop petite","Un ciblage parfait"],"Display : grande portée, mais faible taux de clic, saturation, utilisateurs qui l'ignorent."],
+["c2","Que signifie CPM ?",["Coût pour mille impressions","Coût par minute","Clients par mois","Commission par marketplace"],"CPC = coût par clic, CPA = coût par action."],
+["c2","Comment un influenceur peut-il être rémunéré ?",["Paiement fixe, affiliation ou produits offerts","Uniquement en actions de l'entreprise","Jamais, c'est toujours bénévole","Uniquement au CPM"],"Ce sont les 3 modes de rémunération vus en cours."],
+["c3","Le mot « freemium » est la contraction de…",["Free et Premium","Freedom et Premium","Free et Medium","Freelance et Premium"],"Gratuit + payant : l'art de la frustration contrôlée."],
+["c3","Quel est l'ordre du parcours psychologique en freemium ?",["Découverte sans risque → habitude → apparition des limites → premium","Premium → découverte → habitude → limites","Limites → découverte → premium → habitude","Habitude → premium → découverte → limites"],"On crée d'abord l'habitude, puis on montre les limites."],
+["c3","À quel moment faut-il déclencher la frustration ?",["Quand l'utilisateur a déjà compris la valeur du produit","Dès la première seconde","Jamais","Uniquement après 5 ans d'utilisation"],"Trop tôt, il part avant d'avoir vu la valeur."],
+["c3","Un freemium « trop gratuit » entraîne surtout…",["Des utilisateurs qui ne paient jamais","Des utilisateurs qui partent tout de suite","Une adoption très faible","Une baisse des coûts"],"Trop gratuit = peu de revenus et des coûts élevés. Trop limité = peu d'adoption."],
+["c3","Quel KPI est particulièrement important en freemium ?",["Le taux de conversion free → premium","Le nombre de couleurs de l'interface","Le GMV","La taille du logo"],"On mesure la part des gratuits qui passent au payant."],
+["c3","Laquelle n'est PAS une technique de frustration contrôlée ?",["Supprimer le compte de l'utilisateur","Limiter le nombre d'utilisations","Afficher des publicités","Imposer des temps d'attente"],"Les 5 techniques : fonctionnalités, quantité, pubs, attente, qualité dégradée."],
+["c3","Un risque du freemium est…",["Que les utilisateurs gratuits coûtent trop cher","Que la conversion soit toujours trop élevée","Que les coûts techniques disparaissent","Qu'il n'y ait plus d'utilisateurs gratuits"],"Stockage, IA, support et bande passante peuvent exploser."],
+["c3","Le SaaS consiste à…",["Vendre l'accès en ligne à un logiciel par abonnement","Vendre un CD d'installation une seule fois","Prendre une commission sur des transactions","Vendre de l'espace publicitaire"],"SaaS = Software as a Service."],
+["c3","Une entreprise SaaS a 1 000 clients qui paient 20 € par mois. Son MRR est de…",["20 000 €","1 000 €","10 000 €","200 000 €"],"MRR = 1 000 × 20 €."],
+["c3","Avec un MRR stable de 20 000 €, l'ARR est de…",["240 000 €","20 000 €","200 000 €","2 400 €"],"ARR = MRR × 12."],
+["c3","Si le churn mensuel est de 8 % sur 1 000 clients, l'entreprise perd environ…",["80 clients par mois","8 clients par mois","40 clients par mois","800 clients par mois"],"8 % de 1 000 = 0,08 × 1 000 = 80."],
+["c3","Pourquoi un churn élevé est-il dangereux pour un SaaS ?",["Parce qu'il oblige l'entreprise à remplacer beaucoup de clients régulièrement","Parce qu'il augmente automatiquement la LTV","Parce qu'il supprime les coûts d'acquisition","Parce qu'il garantit la rentabilité"],"Il fait baisser la LTV et oblige à dépenser plus en acquisition."],
+["c3","Le CAC correspond à…",["Le coût d'acquisition client","Le chiffre d'affaires cumulé","Le coût annuel du logiciel","Le nombre de clients actifs"],"CAC = dépenses d'acquisition ÷ nouveaux clients."],
+["c3","La LTV correspond à…",["La valeur totale générée par un client dans le temps","Le nombre de visiteurs gratuits","Le coût d'une publicité","Le taux de clic publicitaire"],"LTV = Lifetime Value."],
+["c3","Quelle situation est la plus favorable ?",["CAC = 50 € et LTV = 150 €","CAC = 100 € et LTV = 50 €","CAC = 80 € et LTV = 80 €","CAC = 200 € et LTV = 20 €"],"La LTV doit dépasser le CAC, idéalement d'environ 3 fois."],
+["c3","Le prix « par utilisateur » est utilisé par exemple par…",["Slack ou Microsoft 365","Une API facturée à l'appel","Un prix sur devis uniquement","Vinted"],"Par usage = API, cloud, IA. Enterprise = sur devis."],
+["c3","L'expansion revenue désigne…",["Les revenus générés par l'upsell ou l'upgrade","Les clients perdus","Le coût d'acquisition","Le revenu publicitaire"],"Un client existant qui paie plus."],
+["c3","Pour l'entreprise, le principal intérêt du SaaS est…",["Des revenus récurrents et prévisibles","Un achat unique et sans relation client","L'absence totale de concurrence","L'absence de mises à jour"],"Il apporte aussi une relation continue, de l'upsell et des données d'usage."],
+["c4","Une marketplace est…",["Une plateforme qui met en relation plusieurs groupes d'utilisateurs pour faciliter une transaction","Un site qui achète et stocke tous ses produits","Un logiciel vendu par abonnement uniquement","Un réseau social sans transaction"],"Airbnb met en relation des hôtes et des voyageurs sans posséder les logements."],
+["c4","Quel KPI est particulièrement important pour une marketplace ?",["GMV","Churn SaaS uniquement","Nombre de couleurs dans l'application","ARR uniquement"],"GMV = montant total des transactions sur la plateforme."],
+["c4","GMV de 1 000 000 € et take rate de 10 %. Le revenu de la plateforme est de…",["100 000 €","1 000 000 €","10 000 €","10 €"],"Revenu = GMV × take rate."],
+["c4","Pour une transaction de 100 € avec 15 % de commission, la marketplace gagne…",["15 €","85 €","100 €","1,5 €"],"La commission est le modèle de revenu le plus classique."],
+["c4","Le take rate est…",["Le pourcentage prélevé par la plateforme","Le montant total des transactions","Le nombre de vendeurs actifs","Le taux de clics"],"Le montant total, c'est le GMV."],
+["c4","Le problème de la poule et de l'œuf signifie que…",["Il faut attirer à la fois l'offre et la demande","Une marketplace doit choisir un logo avant de lancer","Les vendeurs viennent toujours automatiquement","La publicité suffit toujours à créer un marché"],"Sans offre, pas de demande, et inversement."],
+["c4","Pour lancer une marketplace, il vaut mieux…",["Commencer petit et ciblé (niche, zone géographique)","Se lancer partout et pour tout le monde","Attendre que l'offre arrive seule","Supprimer les avis"],"L'objectif est de créer un premier marché liquide."],
+["c4","Un effet de réseau existe quand…",["Le produit devient plus utile quand le nombre d'utilisateurs augmente","Le produit devient moins utile avec plus d'utilisateurs","La plateforme supprime les transactions","Le prix augmente automatiquement tous les jours"],"C'est la définition de l'effet de réseau."],
+["c4","Dans une marketplace, l'effet de réseau est souvent…",["Croisé : l'offre attire la demande, et la demande attire l'offre","Uniquement lié au logo","Sans lien avec les transactions","Impossible à mesurer"],"L'effet direct concerne un seul groupe (WhatsApp)."],
+["c4","Lequel est un exemple d'effet de réseau DIRECT ?",["WhatsApp","Uber","Airbnb","Malt"],"Direct = même groupe (WhatsApp, LinkedIn, Instagram). Croisé = Uber, Airbnb, Vinted, Malt."],
+["c4","Subventionner un côté du marché, c'est…",["Faire payer moins cher, voire rien, à un côté pour lancer la boucle","Doubler la commission des premiers vendeurs","Interdire les premiers acheteurs","Vendre les données des vendeurs"],"Par exemple : vendeurs gratuits au départ ou réduction pour les premiers acheteurs."],
+["c4","Pourquoi la confiance est-elle centrale dans une marketplace ?",["Parce que les transactions se font souvent entre inconnus","Parce que les utilisateurs connaissent toujours les vendeurs","Parce que le paiement sécurisé est inutile","Parce que les avis réduisent toujours les revenus"],"Airbnb, Vinted, Leboncoin : des inconnus échangent de l'argent."],
+["c4","Quel élément aide à créer la confiance ?",["Les avis et notes utilisateurs","L'absence de photos","L'impossibilité de contacter le support","Le paiement hors plateforme"],"Les trois autres détruisent la confiance."],
+["c4","La désintermédiation se produit quand…",["Les utilisateurs finalisent la transaction en dehors de la plateforme","La marketplace augmente son nombre de transactions","Les vendeurs publient plus d'offres","Les acheteurs utilisent les filtres de recherche"],"La plateforme perd alors sa commission."],
+["c4","La liquidité d'une marketplace désigne…",["Sa capacité à faire rencontrer rapidement une offre et une demande pertinentes","Son solde bancaire","Son nombre total d'employés","Son budget de publicité TV"],"Une marketplace liquide, c'est une marketplace où l'on trouve vite."],
+["c4","Quel KPI indique qu'une marketplace crée rapidement de la valeur ?",["Le temps avant la première transaction","Le nombre de couleurs dans l'interface","Le nombre de slides dans le cours","La taille du logo de la plateforme"],"Il mesure la rapidité avec laquelle l'utilisateur trouve de la valeur."],
+["c4","Le multi-homing désigne…",["Le fait d'utiliser plusieurs plateformes concurrentes pour un même besoin","Le fait d'avoir plusieurs maisons sur Airbnb","Un abonnement familial","Le fait de payer hors plateforme"],"Par exemple, un vendeur sur Vinted et sur Leboncoin."],
+["c4","Quel est le principal risque du multi-homing pour la marketplace ?",["La difficulté à fidéliser les utilisateurs","La hausse automatique des commissions","La disparition de la concurrence","L'augmentation garantie des transactions"],"Un inscrit n'est pas forcément fidèle ni exclusif."],
+["c5","Un modèle hybride…",["Combine plusieurs business models pour ne pas dépendre d'une seule source de revenus","Utilise uniquement la publicité","Interdit les offres gratuites","Est toujours plus simple pour l'utilisateur"],"Par exemple, Spotify = freemium + abonnement + publicité."],
+["c5","Spotify combine…",["Freemium + abonnement + publicité","Marketplace + commission uniquement","E-commerce uniquement","Affiliation uniquement"],"Amazon = e-commerce + marketplace + abonnement + publicité."],
+["c5","Un risque des modèles hybrides est…",["Une expérience utilisateur trop complexe","Une dépendance à une seule source de revenus","L'absence totale de revenus","La disparition des coûts"],"Il y a aussi trop de pubs, un conflit gratuit/premium et une rentabilité difficile à mesurer."],
+["c5","L'affiliation consiste à…",["Recommander un produit et toucher une commission quand l'utilisateur réalise une action","Créer et fabriquer soi-même le produit","Vendre un abonnement logiciel","Stocker les produits des partenaires"],"L'action peut être un achat, une inscription, un devis ou un abonnement."],
+["c5","Quel est un avantage de l'affiliation ?",["Un faible coût de départ","Des revenus toujours réguliers","Aucune dépendance aux partenaires","Aucune concurrence SEO"],"Les limites : dépendance, revenus irréguliers, risque de perte de confiance."],
+["c5","Un média étudiant gratuit teste l'affiliation. Quel partenaire est le plus risqué pour la confiance ?",["La formation privée très chère à 100 € par inscription","La banque en ligne pour étudiants","L'assurance habitation","Le site de matériel reconditionné"],"La commission est grosse, mais l'offre sert mal le public et abîme la crédibilité du média."],
+["c5","Dans les business models web, la donnée sert surtout à…",["Améliorer le modèle (ciblage, personnalisation, churn, matching)","Être vendue directement dans tous les cas","Rien, elle est inutile","Remplacer le produit"],"Utiliser la donnée est plus fréquent que la vendre."],
+["c5","En SaaS, la donnée permet surtout de…",["Repérer les clients à risque de churn","Améliorer le matching offre/demande","Cibler des annonces display","Choisir la couleur du logo"],"Le matching concerne les marketplaces, le ciblage la publicité."],
+["c5","Chiffre d'affaires et rentabilité sont-ils la même chose ?",["Non, une entreprise peut générer du chiffre d'affaires sans être rentable","Oui, toujours","Oui, si l'entreprise a beaucoup d'utilisateurs","Oui, si le produit est digital"],"Rentabilité = revenus supérieurs aux coûts."],
+["c5","Un business model rentable doit surtout…",["Générer plus de valeur qu'il ne coûte à maintenir et à développer","Avoir beaucoup d'utilisateurs, même s'ils coûtent tous plus cher qu'ils ne rapportent","Éviter tous les revenus récurrents","Supprimer les KPIs"],"Les revenus doivent couvrir les coûts dans la durée."],
+["c5","Lequel est un signal de business model fragile ?",["L'entreprise dépend d'une seule source de revenus","Le churn est faible","La LTV est bien supérieure au CAC","La marketplace est très liquide"],"Les autres signaux : CAC élevé, churn fort, peu de transactions, baisse de confiance."],
+["c5","Quels KPIs suivre pour un modèle publicitaire ?",["CPM, CPC, CPA, CTR et audience","GMV et take rate","MRR et ARR uniquement","Nombre de slides et taille du logo"],"GMV = marketplace, MRR = SaaS."]
+];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let S={list:[],i:0,score:0,ans:null,order:[],missed:[]};
+function start(n){
+  const ch=$('ch').value;
+  let pool=Q.map((q,k)=>k).filter(k=>ch==='all'||Q[k][0]===ch);
+  pool=shuf(pool);if(n)pool=pool.slice(0,n);
+  S={list:pool,i:0,score:0,ans:null,order:[],missed:[]};
+  next();
+}
+function next(){
+  if(S.i>=S.list.length){S.order=[];return draw()}
+  const q=Q[S.list[S.i]];
+  S.order=q[2].length===2?[0,1]:shuf(q[2].map((_,k)=>k));
+  S.ans=null;draw();
+}
+function draw(){
+  const box=$('qz'),n=S.list.length;
+  $('pb').style.width=n?(Math.min(S.i+(S.ans!==null?1:0),n)/n*100)+'%':'0';
+  if(!n){box.innerHTML='<div class="qcard"><h3>Prêt à t\'entraîner ?</h3><p>Choisis un chapitre, puis lance un examen blanc de 40 questions tirées au hasard, comme le jour J, ou toutes les questions du chapitre. Chaque réponse est corrigée et expliquée tout de suite.</p><p class="tag">'+Q.length+' questions écrites dans le style de ton prof, dont toutes celles de tes quiz en cours.</p></div>';return}
+  if(S.i>=n){
+    const pct=Math.round(S.score/n*100);
+    box.innerHTML='<div class="qcard"><h3>Score : '+S.score+' / '+n+' ('+pct+' %)</h3>'+
+    (S.missed.length?'<p>À revoir :</p><ul class="missed">'+S.missed.map(k=>'<li><b>'+esc(Q[k][1])+'</b><br>→ '+esc(Q[k][2][0])+'<br><span class="tag">'+esc(Q[k][3])+'</span></li>').join('')+'</ul>':'<p>Aucune erreur, bravo.</p>')+
+    '<button id="again">Recommencer</button></div>';
+    $('again').onclick=()=>start(S.list.length===40?40:0);return;
+  }
+  const q=Q[S.list[S.i]];
+  box.innerHTML='<div class="meta">Question '+(S.i+1)+' / '+n+' · score '+S.score+'</div><div class="qcard"><h3>'+esc(q[1])+'</h3><div class="opts">'+
+  S.order.map(k=>{let c='opt';if(S.ans!==null){if(k===0)c+=' r';else if(k===S.ans)c+=' w'}return '<button class="'+c+'" data-k="'+k+'"'+(S.ans!==null?' disabled':'')+'>'+esc(q[2][k])+'</button>'}).join('')+
+  '</div>'+(S.ans!==null?'<div class="expl"><b>'+(S.ans===0?'Bonne réponse.':'Raté : la bonne réponse est « '+esc(q[2][0])+' ».')+'</b> '+esc(q[3])+'</div><p><button id="nx">'+(S.i+1<n?'Question suivante':'Voir mon score')+'</button></p>':'')+'</div>';
+  box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+    if(S.ans!==null)return;S.ans=+b.dataset.k;
+    if(S.ans===0)S.score++;else S.missed.push(S.list[S.i]);
+    draw();$('nx')?.focus();
+  });
+  const nx=$('nx');if(nx)nx.onclick=()=>{S.i++;next()};
+}
+$('go').onclick=()=>start(40);
+$('all').onclick=()=>start(0);
+addEventListener('claude:export',e=>e.detail.setRows('#qz',Q.map(q=>({Chapitre:q[0],Question:q[1],'Bonne réponse':q[2][0],Explication:q[3]}))));
+const h=window.claude?.hot;
+h?.snapshot(()=>({S,ch:$('ch').value}));
+const boot=d=>{if(d&&d.S&&Array.isArray(d.S.list)){S=d.S;if(d.ch)$('ch').value=d.ch}draw()};
+h?.ready?h.ready(boot):boot(h?.data??{});
+}
+</script>
+</body>
+</html>
